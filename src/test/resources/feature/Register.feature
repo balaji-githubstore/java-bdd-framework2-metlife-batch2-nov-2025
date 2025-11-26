@@ -3,6 +3,7 @@ Feature: Register
   as a salesforce user
   I want to create a salesforce account
 
+#  scenario with datatable
   @new
   Scenario: InvalidPhoneNumberErrorValidation
     Given User get into the salesforce application
